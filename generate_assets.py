@@ -259,7 +259,18 @@ def readme() -> str:
     )
     return f"""# Technocore Mark Hybrid
 
-Many agents. One core. This proposal keeps the parent Chip's `8M` octagon and `2M` chamfer logic, then replaces the single central aperture with three separate corner access points. The fourth corner remains solid, making the shared reserve/core visibly unopened while the other corners show independent agents entering the same system.
+![Technocore mascot cover](docs/technocore-mascot-cover.png)
+
+Many agents. One core. This proposal presents Technocore as a friendly technical mascot: an octagonal protocol core with three visible agent access points and one intentionally solid reserve corner. The flat mark keeps the parent Chip's `8M` octagon and `2M` chamfer logic, while the rendered mascot turns the same idea into a social-ready graphic for YouTube and X.
+
+## Mascot Graphics
+
+| Asset | Purpose |
+| --- | --- |
+| `docs/technocore-mascot-cover.png` | 16:9 YouTube/X cover graphic with space for title overlay |
+| `docs/technocore-mascot-square.png` | Square social preview / avatar-style mascot poster |
+
+![Technocore square mascot](docs/technocore-mascot-square.png)
 
 ## Module Construction
 
@@ -277,6 +288,7 @@ Many agents. One core. This proposal keeps the parent Chip's `8M` octagon and `2
 - `dist/lockup-onecolor-light.svg`
 - PNG exports in `dist/png/`
 - Small-size render checks in `renders/`
+- Social copy in `social/`
 
 ## Guideline Check
 
