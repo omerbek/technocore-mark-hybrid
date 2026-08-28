@@ -1,0 +1,21 @@
+{
+  "name": "technocore-mark-hybrid",
+  "version": "1.0.0",
+  "description": "Parametric Technocore logo competition entry generator.",
+  "type": "module",
+  "private": false,
+  "license": "MIT",
+  "author": "omerbek",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/omerbek/technocore-mark-hybrid.git"
+  },
+  "scripts": {
+    "generate": "python generate_assets.py",
+    "check": "node --check render_svg.mjs && python -m py_compile generate_assets.py"
+  },
+  "dependencies": {
+    "@resvg/resvg-js": "^2.6.2"
+  },
+  "devDependencies": {}
+}
